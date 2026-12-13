@@ -81,6 +81,26 @@ const works: Work[] = [
     repo: "https://github.com/mohit-maybe/kisan-mitra",
     internal: "/projects/kisan-saathi",
   },
+  {
+    n: "06",
+    title: "North Star",
+    kind: "EdTech · Career Guidance",
+    year: "2026",
+    blurb:
+      "A student career-guidance experience built around one question: where am I going? Students begin with a self-discovery assessment about how they think, learn, and make decisions, then use those insights to explore education and career directions through a guided path-mapping journey. A consultation-booking flow helps them take the next step.",
+    tags: ["EdTech", "Self-discovery", "Career Mapping", "Lovable"],
+    href: "https://northstarofficial.lovable.app",
+  },
+  {
+    n: "07",
+    title: "Virsa Punjab",
+    kind: "Digital Heritage · Interactive Storytelling",
+    year: "2026",
+    blurb:
+      "An immersive digital chronicle of Panjab, bringing its history, culture, sacred text, and collective memory into one experience. It combines an interactive map centred on Nankana Sahib, Japji Sahib verses presented in Gurmukhi with English transliteration, and four story-led entry points explored through scroll-driven storytelling.",
+    tags: ["Digital Heritage", "Base44", "Leaflet", "Esri Maps", "Gurmukhi"],
+    href: "https://punjabofficial.base44.app",
+  },
 ];
 
 export function WorkPage() {
@@ -159,7 +179,7 @@ export function WorkPage() {
         ))}
 
         <li className="grid grid-cols-[auto_1fr_auto] items-baseline gap-6 border-b border-dashed border-bone/20 py-12 md:gap-12">
-          <span className="display text-3xl text-bone/30 md:text-5xl">06</span>
+          <span className="display text-3xl text-bone/30 md:text-5xl">08</span>
           <div>
             <h2 className="display text-4xl text-bone/40 md:text-7xl">[ Forthcoming ]</h2>
             <p className="mt-2 max-w-xl text-sm text-bone/50">
