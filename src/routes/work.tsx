@@ -90,6 +90,7 @@ const works: Work[] = [
       "A student career-guidance experience built around one question: where am I going? Students begin with a self-discovery assessment about how they think, learn, and make decisions, then use those insights to explore education and career directions through a guided path-mapping journey. A consultation-booking flow helps them take the next step.",
     tags: ["EdTech", "Self-discovery", "Career Mapping", "Lovable"],
     href: "https://northstarofficial.lovable.app",
+    internal: "/projects/north-star",
   },
   {
     n: "07",
@@ -100,6 +101,7 @@ const works: Work[] = [
       "An immersive digital chronicle of Panjab, bringing its history, culture, sacred text, and collective memory into one experience. It combines an interactive map centred on Nankana Sahib, Japji Sahib verses presented in Gurmukhi with English transliteration, and four story-led entry points explored through scroll-driven storytelling.",
     tags: ["Digital Heritage", "Base44", "Leaflet", "Esri Maps", "Gurmukhi"],
     href: "https://punjabofficial.base44.app",
+    internal: "/projects/virsa-punjab",
   },
 ];
 
