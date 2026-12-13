@@ -10,7 +10,6 @@ import {
   Layers,
   Compass,
   Languages,
-  Route,
 } from "lucide-react";
 
 export const Route = createFileRoute("/projects/virsa-punjab")({
