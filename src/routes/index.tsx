@@ -240,4 +240,20 @@ const previews = [
     href: "https://axion-ai-1.lovable.app",
     internal: "/projects/axion-ai",
   },
+  {
+    title: "North Star",
+    kind: "EdTech · Career Guidance",
+    year: "2026",
+    blurb: "A self-discovery and career-mapping experience that helps students understand how they think, learn, and decide — then explore education and career directions and book a consultation.",
+    tags: ["EdTech", "Career Guidance", "Lovable"],
+    href: "https://northstarofficial.lovable.app",
+  },
+  {
+    title: "Virsa Punjab",
+    kind: "Digital Heritage · Storytelling",
+    year: "2026",
+    blurb: "An interactive chronicle of Panjab featuring a map centred on Nankana Sahib, Japji Sahib in Gurmukhi with transliteration, and four story-led journeys through Punjabi history and culture.",
+    tags: ["Digital Heritage", "Base44", "Gurmukhi"],
+    href: "https://punjabofficial.base44.app",
+  },
 ];
