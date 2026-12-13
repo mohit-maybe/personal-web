@@ -5,7 +5,14 @@ export default defineConfig({
     ssr: false,
     prerender: {
       enabled: true,
-      routes: ["/", "/about", "/contact"],
+      routes: [
+        "/",
+        "/about",
+        "/contact",
+        "/work",
+        "/projects/north-star",
+        "/projects/virsa-punjab",
+      ],
     },
   },
 });
